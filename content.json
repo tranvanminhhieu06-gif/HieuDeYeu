@@ -1,0 +1,240 @@
+{
+  "site": {
+    "name": "Hiểu để yêu",
+    "title": "Hiểu để yêu – Cộng đồng gia đình thấu hiểu",
+    "description": "Cộng đồng Hiểu để yêu – nơi mẹ bỉm và các gia đình cùng chia sẻ, kết nối và thấu hiểu nhau. Sáng lập bởi Cao Tuệ Hoa.",
+    "logo": "https://w.ladicdn.com/66035f2fb2a09e001205b523/hieu-de-yeu-team-2-20251227170703-kidea.png",
+    "headerCta": "Đăng ký tham gia",
+    "stickyCta": "Đăng ký giữ chỗ · 349.000đ",
+    "nav": [
+      { "label": "Chương trình", "target": "#chuong-trinh" },
+      { "label": "Diễn giả & quà", "target": "#dien-gia" },
+      { "label": "Về chúng tôi", "target": "#ve-chung-toi" },
+      { "label": "Hoạt động", "target": "#hoat-dong" },
+      { "label": "Phản hồi", "target": "#phan-hoi" }
+    ]
+  },
+  "hero": {
+    "show": true,
+    "welcome": "Chào mừng bạn đến với cộng đồng Hiểu để yêu",
+    "eyebrow": "Chuỗi workshop",
+    "title": "Vui chơi",
+    "titleHighlight": "Hiểu để yêu",
+    "programNo": "Số 10",
+    "lead": "Những khoảnh khắc vui chơi, tương tác và bên nhau thật trọn vẹn sẽ giúp các thành viên gia đình thấu hiểu nhau hơn.",
+    "stats": [
+      { "value": "4.9", "label": "Đánh giá trung bình", "stars": true },
+      { "value": "1.300+", "label": "Thành viên cộng đồng", "stars": false },
+      { "value": "8", "label": "Chương trình đã tổ chức", "stars": false }
+    ],
+    "ctaPrimary": "Đăng ký giữ chỗ",
+    "ctaSecondary": "Xem chi tiết chương trình",
+    "video": "https://s.ladicdn.com/66035f2fb2a09e001205b523/a_0001c186a251221_1144586n_canon-1-20251227044734-8518a.mp4",
+    "poster": "https://w.ladicdn.com/s1000x600/66035f2fb2a09e001205b523/bia-fb-20251227052834-hyj4c.jpg",
+    "decoTop": "https://w.ladicdn.com/s350x350/66035f2fb2a09e001205b523/thanh-phan-09-20251227052819-2h-aj.png",
+    "decoBottom": "https://w.ladicdn.com/s400x400/66035f2fb2a09e001205b523/thanh-phan-10-20251227052819-zokd4.png"
+  },
+  "perks": {
+    "show": true,
+    "title": "Quyền lợi khi tham dự",
+    "subtitle": "Một buổi sáng trọn vẹn cho cả gia đình – vui chơi, kết nối và mang về những kỷ niệm đẹp.",
+    "items": [
+      { "icon": "💬", "title": "Giao lưu chia sẻ", "text": "Trò chuyện cùng diễn giả và các thành viên trong cộng đồng." },
+      { "icon": "📸", "title": "Chụp ảnh chuyên nghiệp", "text": "Nhận toàn bộ ảnh gốc và 5 ảnh được chỉnh sửa chuyên nghiệp." },
+      { "icon": "🎲", "title": "Minigame có thưởng", "text": "Vừa vui chơi vừa có cơ hội nhận quà dành cho người chiến thắng." },
+      { "icon": "🍉", "title": "Hoa quả theo mùa", "text": "Thưởng thức trái cây tươi ngon trong suốt chương trình." },
+      { "icon": "🎁", "title": "Bốc thăm trúng thưởng", "text": "Dành cho khách hàng có phát sinh mua hàng tại Minizon Kids." },
+      { "icon": "🌱", "title": "Gieo hạt Hiểu để yêu #2", "text": "Sau chương trình, tiếp tục tham gia minigame online và nhận giải." }
+    ]
+  },
+  "event": {
+    "show": true,
+    "title": "Thông tin chương trình",
+    "info": [
+      { "icon": "🗓️", "label": "Thời gian", "text": "8:00 – 12:00, Chủ nhật 05/04/2026" },
+      { "icon": "📍", "label": "Địa điểm", "text": "AKA Coffee – Số 31 TT17, KĐT Văn Phú, Hà Đông, Hà Nội" },
+      { "icon": "☕", "label": "Lưu ý", "text": "Thành viên tự túc di chuyển và thanh toán đồ uống tại quán." }
+    ],
+    "seatsTitle": "Số lượng giới hạn",
+    "seatsIntro": "Hoàn thiện đăng ký và chuyển phí cam kết sớm để giữ chỗ.",
+    "seats": [
+      "**Khách hàng Minizon Kids có vé bốc thăm:** không giới hạn số lượng, hoàn thiện thủ tục trước **23h59 ngày 30/03/2026**.",
+      "**Khách hàng Minizon Kids chưa có vé bốc thăm:** giới hạn **20 suất** chuyển phí cam kết đầu tiên.",
+      "**Thành viên khác:** giới hạn **10 suất** chuyển phí cam kết đầu tiên."
+    ],
+    "deadline": "2026-03-30T23:59",
+    "deadlineTitle": "Hạn chót đăng ký",
+    "deadlineNote": "hoặc đến khi đủ số lượng",
+    "closedNote": "Đã hết hạn đăng ký chương trình này",
+    "closedButton": "Nhận thông báo chương trình sau"
+  },
+  "pricing": {
+    "badge": "Giảm 50%",
+    "label": "Vé tham dự",
+    "price": "349.000đ",
+    "oldPrice": "680.000đ",
+    "save": "Tiết kiệm 331.000đ",
+    "deposit": "Phí cam kết: 100.000đ",
+    "depositNote": "Hoàn lại khi bạn có mặt tại chương trình.",
+    "cta": "Đăng ký ngay"
+  },
+  "speaker": {
+    "show": true,
+    "sectionTitle": "Diễn giả, quà tặng & giải thưởng",
+    "eyebrow": "Giao lưu chia sẻ cùng",
+    "name": "Diễn giả Cao Tuệ Hoa",
+    "photo": "https://w.ladicdn.com/s600x600/66035f2fb2a09e001205b523/cao-tue-hoa-talkshow-5-20251227125943-7f1gr.png",
+    "roles": ["Nhà sáng lập Minizon Kids", "Nhà sáng lập cộng đồng Hiểu để yêu"]
+  },
+  "gifts": {
+    "title": "🎁 Quà tặng hấp dẫn",
+    "image": "https://w.ladicdn.com/s650x650/66035f2fb2a09e001205b523/cao-tue-hoa-talkshow-1-20251227115057-hmb9m.png",
+    "groups": [
+      { "label": "Thắng minigame (5 giải)", "items": ["Bể bơi 3 tầng Motaro 1,5m × 1,5m × 50cm", "Bát ăn dặm có đế hút Gooby"] },
+      { "label": "Tất cả thành viên tham gia", "items": ["Gấu bông Jellycat hoặc bộ thẻ học thông minh 16 chủ đề"] }
+    ]
+  },
+  "prizes": {
+    "title": "🎉 Bốc thăm trúng thưởng",
+    "items": [
+      { "name": "🥇 Giải Nhất", "value": "Quà đặc biệt" },
+      { "name": "🥈 Giải Nhì", "value": "2.000.000đ" },
+      { "name": "🥉 Giải Ba", "value": "1.000.000đ" },
+      { "name": "🏅 5 Giải tiềm năng", "value": "500.000đ" }
+    ],
+    "note": "Giá trị giải là giá trị quà tặng.",
+    "image": "https://w.ladicdn.com/s550x550/66035f2fb2a09e001205b523/cskh-vip-5-20260311073836-afyzp.png"
+  },
+  "letter": {
+    "show": true,
+    "eyebrow": "Thư ngỏ từ nhà sáng lập",
+    "title": "Bạn thân mến, chào đón bạn đến với Hiểu để yêu!",
+    "photo": "https://w.ladicdn.com/s750x750/66035f2fb2a09e001205b523/cao-tue-hoa-talkshow-5-20251227125943-7f1gr.png",
+    "motto": "Hiểu mình để hiểu người",
+    "paragraphs": [
+      "Sau nhiều năm đồng hành cùng hàng ngàn mẹ bỉm và những trải nghiệm làm mẹ của bản thân, Hoa nhận ra rằng: *hành trình làm mẹ là hành trình hạnh phúc nhưng cũng rất nhiều thử thách.*",
+      "Năm 2024, Hoa bắt đầu hành trình giúp bản thân vượt qua những khổ đau và học tập để hoàn thiện hơn mỗi ngày. Những giá trị ấy tuyệt vời đến mức Hoa mong muốn mang chúng đến với nhiều người hơn, đặc biệt là khách hàng của Minizon.",
+      "Hoa ấp ủ tạo nên một không gian an toàn để các chị em, đặc biệt là mẹ bỉm, được chia sẻ, kết nối và dần thấu hiểu chính mình – tiến đến yêu thương gia đình một cách trọn vẹn. Ngày **22/02/2025**, cộng đồng Hiểu để yêu chính thức được thành lập.",
+      "Hoa cùng đội ngũ triển khai các chương trình online qua Zoom và workshop offline, giúp các thành viên cùng học tập, đúc kết bài học quý giá và ứng dụng vào đời sống. Hiện cộng đồng đã có **1.300 thành viên**.",
+      "Cùng với sự hoàn thiện mỗi ngày của bản thân, Hoa mong muốn tạo nên:"
+    ],
+    "wishes": [
+      "Hệ sinh thái Minizon với sản phẩm, dịch vụ chất lượng tốt nhất",
+      "Cộng đồng Hiểu để yêu với nhiều chương trình, khóa học giá trị vượt trội"
+    ],
+    "closing": [
+      "Hoa mời bạn tham gia các chương trình trong cộng đồng, hoặc hợp tác đồng hành cùng Hoa, cùng Minizon và Hiểu để yêu mang nhiều giá trị đến với mọi người.",
+      "Chân thành cảm ơn bạn!"
+    ],
+    "signature": "Cao Tuệ Hoa",
+    "signatureRole": "Nhà sáng lập cộng đồng Hiểu để yêu\nFounder & CEO chuỗi hệ thống mẹ bé Minizon Kids"
+  },
+  "gallery": {
+    "show": true,
+    "title": "Các hoạt động",
+    "subtitle": "Tính đến tháng 12/2025, cộng đồng đã tổ chức 2 chương trình offline và 6 chương trình online qua Zoom.",
+    "moreButton": "Xem thêm ảnh",
+    "images": [
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07162-2-20251227154855-qfgbm.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07185-1-20251227154856-xnsnq.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06515-20251227154414-fn9xr.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06959-min-20251227153524-u5fok.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06970-min-20251227153530-lenp7.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06967-min-20251227153530-f1uas.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06964-min-20251227153524-vx9_c.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06956-min-20251227153524-k-rbk.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06950-min-20251227153524-7wn8j.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06946-min-20251227153524-s7miz.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06944-min-20251227153524-xyrxc.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06939-min-20251227153524-utrnc.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06972-min-20251227153530-dnsg6.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06922-min-20251227153524-un-u1.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06919-min-20251227153524-edjmd.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc06990-20251227154414-zzn6i.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07095-20251227154414-wsukv.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07155-20251227154427-_nglu.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07150-20251227154427-vr51k.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07147-20251227154427-sko4x.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07141-20251227154426-q7ymy.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07135-20251227154426-jhydw.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07125-20251227154426-cvzgj.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07113-20251227154426-yd1kj.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07110-20251227154414-7lbh2.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07100-20251227154414-eq3im.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07082-20251227154414-t67zi.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07076-20251227154414-y1fro.jpg",
+      "https://w.ladicdn.com/s1000x850/66035f2fb2a09e001205b523/dsc07064-20251227154414-ll2tg.jpg"
+    ]
+  },
+  "feedback": {
+    "show": true,
+    "title": "Phản hồi của thành viên",
+    "subtitle": "Cao Tuệ Hoa cùng đội ngũ luôn lắng nghe chia sẻ của các thành viên để hoàn thiện và cải tiến các chương trình.",
+    "items": [
+      { "image": "https://w.ladicdn.com/s500x500/66035f2fb2a09e001205b523/screenshot-2568-12-27-at-215127-20251227145148-unvmo.png", "name": "Chị Kim Huệ", "place": "Hà Nội" },
+      { "image": "https://w.ladicdn.com/s600x500/66035f2fb2a09e001205b523/screenshot-2568-12-27-at-220313-20251227150332-d1wwg.png", "name": "Thành viên cộng đồng", "place": "Hà Nội" },
+      { "image": "https://w.ladicdn.com/s500x500/66035f2fb2a09e001205b523/bia-fb-20251227052834-hyj4c.jpg", "name": "Cộng đồng Hiểu để yêu", "place": "Hà Nội" }
+    ]
+  },
+  "partners": {
+    "show": true,
+    "title": "Đơn vị đồng hành & tài trợ",
+    "subtitle": "Cao Tuệ Hoa và các thành viên chân thành cảm ơn sự tin tưởng đồng hành, tài trợ của các cá nhân và tổ chức – đã góp phần mang đến những giá trị tuyệt vời cho cộng đồng.",
+    "items": [
+      { "label": "Đơn vị đồng tổ chức", "name": "Minizon Kids", "image": "https://w.ladicdn.com/s550x550/66035f2fb2a09e001205b523/mnz-20251228054834-_l_vw.png", "darkBackground": true },
+      { "label": "Đơn vị tài trợ", "name": "M&T Group", "image": "https://w.ladicdn.com/s550x550/66035f2fb2a09e001205b523/khahuyencom-20250314032019-9l1zh.png", "darkBackground": false },
+      { "label": "Đơn vị tài trợ", "name": "Supdry", "image": "https://w.ladicdn.com/s500x450/66035f2fb2a09e001205b523/sdry-20251227151706-qx1li.png", "darkBackground": false }
+    ]
+  },
+  "cta": {
+    "show": true,
+    "script": "Đồng hành cùng Hiểu để yêu",
+    "title": "Giữ chỗ cho gia đình bạn ngay hôm nay",
+    "text": "Vé tham dự chỉ **349.000đ** – phí cam kết 100.000đ được hoàn lại khi bạn tham gia.",
+    "primary": "Đăng ký tham gia",
+    "secondary": "Hợp tác / Tài trợ"
+  },
+  "form": {
+    "endpoint": "",
+    "title": "Đăng ký tham gia Vui chơi Hiểu để yêu",
+    "intro": "Điền thông tin bên dưới – đội ngũ sẽ liên hệ xác nhận với bạn.",
+    "roles": ["Khách hàng Minizon", "Thành viên Hiểu để yêu", "Khác"],
+    "stages": ["Độc thân", "Chuẩn bị kết hôn", "Đã kết hôn, chưa có em bé", "Đang mang bầu", "Con 0–1 tuổi", "Con 1–3 tuổi", "Con 3–5 tuổi", "Con học cấp 1"],
+    "members": ["Tôi", "Chồng / Vợ", "1 con", "2 con", "3 con"],
+    "submit": "Gửi đăng ký",
+    "successTitle": "Đăng ký thành công!",
+    "successText": "Bước cuối: chuyển khoản **phí cam kết 100.000đ** để giữ chỗ. Khoản phí này được hoàn lại khi bạn tham gia chương trình.",
+    "successFooter": "Đội ngũ quản trị và Cao Tuệ Hoa sẽ liên hệ với bạn trong thời gian sớm nhất. Cảm ơn bạn đã đồng hành cùng Hiểu để yêu!",
+    "closedTitle": "Chương trình này đã đóng đăng ký",
+    "closedText": "Cảm ơn bạn đã quan tâm! Tham gia nhóm Zalo để nhận thông báo sớm nhất về chương trình tiếp theo.",
+    "partnerTitle": "Đồng hành cùng Hiểu để yêu",
+    "partnerIntro": "Để lại thông tin, chúng tôi sẽ liên hệ trao đổi chi tiết.",
+    "partnerTypes": ["Hợp tác", "Tài trợ", "Làm diễn giả"],
+    "partnerDone": "Cảm ơn bạn! Đội ngũ Hiểu để yêu sẽ liên hệ trong 1–2 ngày làm việc."
+  },
+  "bank": {
+    "name": "BIDV",
+    "account": "168 2000 168",
+    "owner": "TRAN THI HUYEN",
+    "note": "Tên + SĐT + VCHDY10",
+    "qr": "https://w.ladicdn.com/s600x550/66035f2fb2a09e001205b523/huyenbidv-20240819095100-ic1_a.jpg"
+  },
+  "contact": {
+    "hotline": "",
+    "email": "",
+    "website": "https://www.hieudeyeu.com",
+    "facebook": "https://www.facebook.com/hieudeyeuteam/",
+    "zalo": "https://zalo.me/g/aovjwa578"
+  },
+  "footer": {
+    "motto": "Hiểu mình để hiểu người",
+    "about": "Dự án thuộc Minizon Kids – đồ mẹ và bé.\nNhà sáng lập: Cao Tuệ Hoa",
+    "links": [
+      { "label": "Chính sách đổi trả & vận chuyển", "url": "#" },
+      { "label": "Điều khoản sử dụng", "url": "#" },
+      { "label": "Chính sách bảo mật", "url": "#" },
+      { "label": "Liên hệ", "url": "#" }
+    ],
+    "copyright": "Cộng đồng Hiểu để yêu · hieudeyeu.com"
+  }
+}

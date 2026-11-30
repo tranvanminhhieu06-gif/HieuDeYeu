@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Quản trị – Hiểu để yêu</title>
+  <link rel="icon" href="https://w.ladicdn.com/66035f2fb2a09e001205b523/hieu-de-yeu-team-2-20251227170703-kidea.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <img src="https://w.ladicdn.com/66035f2fb2a09e001205b523/hieu-de-yeu-team-2-20251227170703-kidea.png" alt="" width="32" height="32">
+    <div><b>Quản trị nội dung</b><span>Hiểu để yêu</span></div>
+  </div>
+  <div class="status" id="status" aria-live="polite"><span class="dot"></span><span class="status__text">Đang tải…</span></div>
+  <div class="topbar__actions">
+    <button class="tbtn" id="btnGithub" title="Kết nối GitHub"><span class="gh-dot"></span>GitHub</button>
+    <div class="menu">
+      <button class="tbtn" id="btnMore" aria-haspopup="true" aria-expanded="false">Thêm ▾</button>
+      <div class="menu__list" id="moreMenu" hidden>
+        <button data-act="download">⬇️ Tải file content.json</button>
+        <button data-act="import">⬆️ Nhập từ file content.json</button>
+        <button data-act="reload">🔄 Tải lại bản mới nhất</button>
+        <button data-act="revert" class="danger">↩️ Bỏ mọi thay đổi chưa lưu</button>
+      </div>
+    </div>
+    <a class="tbtn" href="../" target="_blank" rel="noopener">Xem trang ↗</a>
+    <button class="tbtn tbtn--primary" id="btnSave" title="Ctrl + S">Lưu &amp; đăng lên</button>
+  </div>
+</header>
+
+<div class="banner" id="draftBanner" hidden>
+  <span>Bạn có bản nháp chưa lưu từ <b id="draftTime"></b>.</span>
+  <button class="tbtn tbtn--sm tbtn--primary" id="draftRestore">Khôi phục bản nháp</button>
+  <button class="tbtn tbtn--sm" id="draftDiscard">Bỏ bản nháp</button>
+</div>
+
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Các phần nội dung"></nav>
+
+  <main class="editor" id="editor">
+    <div class="editor__head">
+      <div>
+        <p class="editor__group" id="editorGroup"></p>
+        <h1 id="editorTitle">Đang tải…</h1>
+        <p class="editor__desc" id="editorDesc"></p>
+      </div>
+      <button class="tbtn tbtn--sm only-mobile" id="btnShowPreview">Xem trước</button>
+    </div>
+    <div id="fields" class="fields"></div>
+  </main>
+
+  <aside class="preview" id="preview">
+    <div class="preview__bar">
+      <b>Xem trước</b>
+      <div class="seg" role="group" aria-label="Kích thước xem trước">
+        <button data-device="desktop" class="on">Máy tính</button>
+        <button data-device="mobile">Điện thoại</button>
+      </div>
+      <button class="tbtn tbtn--sm only-mobile" id="btnHidePreview">Đóng</button>
+    </div>
+    <div class="preview__frame" id="previewFrame">
+      <iframe id="previewIframe" src="../index.html?preview=1" title="Xem trước trang"></iframe>
+    </div>
+  </aside>
+</div>
+
+<!-- Kết nối GitHub -->
+<div class="modal" id="ghModal" hidden role="dialog" aria-modal="true" aria-labelledby="ghTitle">
+  <form class="modal__box" id="ghForm">
+    <button type="button" class="modal__close" data-close aria-label="Đóng">×</button>
+    <h2 id="ghTitle">Kết nối GitHub</h2>
+    <p class="muted">Trang admin lưu nội dung thẳng vào kho GitHub của website. Bạn cần một <b>mã truy cập (token)</b> để được phép lưu.</p>
+
+    <details class="howto">
+      <summary>Cách tạo token (làm 1 lần, khoảng 2 phút)</summary>
+      <ol>
+        <li>Mở <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a> (đăng nhập GitHub nếu được hỏi).</li>
+        <li><b>Token name</b>: đặt tên dễ nhớ, ví dụ <code>Admin Hiểu để yêu</code>. <b>Expiration</b>: chọn thời hạn (ví dụ 1 năm).</li>
+        <li><b>Repository access</b>: chọn <i>Only select repositories</i> → chọn kho <code id="howtoRepo">HieuDeYeu</code>.</li>
+        <li><b>Permissions → Repository permissions → Contents</b>: chọn <i>Read and write</i>.</li>
+        <li>Bấm <b>Generate token</b>, sao chép mã bắt đầu bằng <code>github_pat_</code> và dán vào ô bên dưới.</li>
+      </ol>
+      <p class="muted small">Token chỉ có quyền với đúng kho này. Không gửi token cho bất kỳ ai.</p>
+    </details>
+
+    <div class="grid2">
+      <label class="f"><span>Tài khoản / tổ chức</span><input name="owner" required></label>
+      <label class="f"><span>Tên kho (repository)</span><input name="repo" required></label>
+      <label class="f"><span>Nhánh</span><input name="branch" required></label>
+      <label class="f"><span>File nội dung</span><input name="path" required></label>
+    </div>
+    <label class="f"><span>Token</span><input name="token" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+    <label class="check"><input type="checkbox" name="remember"> Ghi nhớ token trên máy này <small class="muted">(bỏ chọn nếu dùng máy chung – token sẽ mất khi đóng trình duyệt)</small></label>
+    <p class="msg" id="ghMsg" hidden></p>
+    <div class="modal__actions">
+      <button type="button" class="tbtn" id="ghDisconnect">Ngắt kết nối</button>
+      <button type="submit" class="tbtn tbtn--primary">Kết nối &amp; tải nội dung</button>
+    </div>
+  </form>
+</div>
+
+<input type="file" id="importFile" accept="application/json,.json" hidden>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="admin.js"></script>
+</body>
+</html>
